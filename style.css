@@ -1,0 +1,177 @@
+.orqa{
+    background-color: rgb(35, 34, 78);
+    height: 1220px;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    gap:20px;
+    color: white;
+    justify-content: center;
+}
+.nav button{
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    color: white;
+    background-color: blue;
+    border-color: black;
+        text-decoration: none;
+}
+.nav button:hover{
+    background-color: greenyellow;
+    color: black;
+}
+
+.button2{
+    background-color: blue;
+    border-color: blue;
+    width: 176px;
+    height: 48px;
+    border-radius: 10px;
+}
+
+.button2:hover{
+    background-color: greenyellow;
+    border-color: greenyellow;
+}
+
+.yozuv{
+    color: white;
+    font-weight: bold;
+}
+.yozuv1{
+    color: #41E295;
+}
+.yozuv2{
+    color: #EDCB50;
+}
+.yozuv3{
+    color: white;
+}
+
+.yoz{
+    margin-top: -1200px;
+    margin-left: 250px;
+}
+
+h1{
+    font-weight: bold;
+    font-size: 40px;
+}
+
+
+.img1{
+    width: 72px;
+    height: 72px;
+    margin-left: 100px;
+    margin-top: 100px;
+    position: absolute;
+    animation-name: rotate;
+    animation-duration: 100s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+} 
+@keyframes rotate{
+    0%{
+        transform: rotateZ(0deg);
+    }
+    50%{
+        transform: rotateZ(360deg);
+    }
+    100%{
+        transform: rotateZ(3600deg);
+    }
+}
+
+.img6{
+    width: 40px;
+    height: 38px;
+    position: absolute;
+    margin-top: -150px;
+    margin-left: 1500px;
+    animation-name: rotate;
+    animation-duration: 100s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.img3{
+    width: 59px;
+    height: 48px;
+    position: absolute;
+    margin-top: 410px;
+    margin-left: 110px;
+    animation-name: rotate1;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes rotate1{
+    0%{
+        margin-left: 0px;
+    }
+}
+
+.img5{
+    width: 520px;
+    height: 710px;
+    position: absolute;
+    margin-left: 1000px;
+    margin-top: -730px;
+    animation-name: rotate2;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes rotate2{
+    0%{
+        transform: rotateZ(0deg);
+    }
+    50%{
+        transform: rotateZ(5deg);
+    }
+    100%{
+        transform: rotateZ(-5deg);
+    }
+}
+
+
+.img2{
+    position: absolute;
+    margin-left: 430px;
+    margin-top: 280px;
+    animation-name: rotate;
+    animation-duration: 100s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.img4{
+    position: absolute;
+    margin-left: 890px;
+    margin-top: 400px;
+    animation-name: rotate3;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes rotate3{
+    0%{
+        transform: rotateZ(0deg);
+    }
+    50%{
+        transform: rotateZ(180deg);
+    }
+    100%{
+        transform: rotateZ(360deg);
+    }
+}
+
+.img7{
+    margin-top: 450px;
+
+}
+
